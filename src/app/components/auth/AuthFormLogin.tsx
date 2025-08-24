@@ -41,8 +41,10 @@ export function AuthFormLogin({ ...props }: AuthFormLoginProps) {
                 control={props.form.control}
                 name="password"
                 render={({ field }) => (
-                    <FormItem>
-                        <FormLabel>Senha</FormLabel>
+                    <FormItem className="flex flex-col gap-4">
+                        <FormLabel className="text-xl text-zinc-700">
+                            Senha
+                        </FormLabel>
                         <FormControl>
                             <Input
                                 type="password"
